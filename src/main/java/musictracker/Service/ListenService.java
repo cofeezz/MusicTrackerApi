@@ -67,8 +67,6 @@ public class ListenService {
 
         listen.setUser(userService.getEntityOrThrow(request.userId()));
         listen.setTrack(trackService.getEntityOrThrow(request.trackId()));
-        listen.setListenedAt(request.listenedAt() != null ? request.listenedAt() : listen.getListenedAt());
-        listen.setDurationSeconds(request.durationSeconds());
 
         return toResponse(listenRepository.save(listen));
     }
