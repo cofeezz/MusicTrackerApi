@@ -96,7 +96,8 @@ public class ListenController {
     }
 
     @PutMapping("/{id}")
-    @Operation(summary = "Corrigir uma escuta já registrada")
+    @Operation(summary = "Corrigir a faixa de uma escuta já registrada",
+            description = "Só a faixa pode ser corrigida. A data e o tempo escutado ficam como foram registrados.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Escuta atualizada"),
             @ApiResponse(responseCode = "400", description = "Dados inválidos ou ID em formato incorreto"),

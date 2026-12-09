@@ -201,7 +201,7 @@ Listagens são paginadas. IDs são numéricos; enviar um valor não numérico de
 | GET | `/listens/{id}` | Busca uma das suas escutas |
 | GET | `/listens` | Lista as suas escutas |
 | GET | `/listens/by-user/{userId}` | Lista as escutas de um usuário (só as suas) |
-| PUT | `/listens/{id}` | Atualiza uma das suas escutas |
+| PUT | `/listens/{id}` | Corrige a faixa de uma das suas escutas (data e tempo escutado não mudam) |
 | DELETE | `/listens/{id}` | Remove uma das suas escutas |
 
 </details>
